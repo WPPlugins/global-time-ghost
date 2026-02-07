@@ -1,15 +1,15 @@
 === Global Time Ghost – Local Time Converter ===
 Contributors:      aacers
-Donate link:       https://pluginjoy.com
-Tags:              timezone, local time, utc, gutenberg block, events, 
+Donate link:       https://pluginjoy.com/product/global-time-ghost-pro/
+Tags:              timezone, local time, utc, gutenberg block, events
 Requires at least: 5.8
 Tested up to:      6.8
-Stable tag:        2.2.0
+Stable tag:        2.3.0
 Requires PHP:      7.4
 License:           GPLv2 or later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
 
-Show any UTC time in the visitor’s real local timezone — automatically. Gutenberg block + shortcode. Zero config. Works with every cache & CDN.
+Show any UTC time in the visitor's real local timezone — automatically. Gutenberg block + shortcode. Zero config. Works with every cache & CDN.
 
 == Description ==
 
@@ -33,74 +33,82 @@ Perfect for:
 - Gorgeous purple badge with hover effect
 - Automatic timezone detection via browser (Intl API + cookie)
 - Works perfectly with WP Rocket, LiteSpeed, Cloudflare, SiteGround, Kinsta — all caches & CDNs
-- No settings page needed — works out of the box
-- No JavaScript loaded on pages without the shortcode
+- Modern admin dashboard with stats
+- Zero configuration needed — works out of the box
+- No JavaScript loaded on pages without the shortcode (~4 KB total)
 
 **Pro version – Lifetime license $39 (one-time)**
-- Auto-convert times inside **The Events Calendar**, **WooCommerce**, **LearnDash**, etc.
-- Live countdown timer shortcode
-- Live clock shortcode `[current_local_time]`
-- Convert times in email newsletters (MailPoet, FluentCRM, etc.)
-- Full badge customizer (colors, radius, icons, borders)
-- Priority support + all future features
+- Auto-convert times inside **The Events Calendar**, **WooCommerce**, **LearnDash**
+- Timezone dropdown widget for manual selection
+- Custom badge colors and styles
+- Analytics dashboard with conversion tracking
+- Priority email support
+- Lifetime updates
 
-<a href="https://pluginjoy.com/product/global-time-ghost-pro/" target="_blank">Get Global Time Ghost Pro →</a>
+[View Pro Features & Pricing →](https://pluginjoy.com/product/global-time-ghost-pro/)
 
 == Installation ==
 
-1. Upload the plugin or install it directly from the WordPress plugin directory.
-2. Activate the plugin.
-3. Use the shortcode anywhere:
-
-`[gtg_time date="2025-12-31 23:59:59"]`  
-`[gtg_time date="2025-07-15 10:00:00" format="F j, Y @ g:i A"]`
-
-Done! No configuration required.
+1. Upload to `/wp-content/plugins/` or install via WordPress
+2. Activate the plugin
+3. Use `[gtg_time date="2025-12-25 15:00:00"]` anywhere
+4. Done! No settings required.
 
 == Frequently Asked Questions ==
 
-= How does timezone detection work? =
-Uses the modern `Intl.DateTimeFormat()` browser API (100% accurate), stores the timezone in a cookie for 180 days, falls back to UTC if JavaScript is disabled.
+= Does this work with page caching? =
 
-= Does it work with page caching (WP Rocket, LiteSpeed, Cloudflare)? =
-Yes — 100%. JavaScript only loads when a shortcode is present, and the cookie ensures correct time even on cached pages.
+Yes! Works perfectly with WP Rocket, LiteSpeed, Cloudflare, and all caching plugins. The conversion happens in the browser.
 
-= Does it work with WooCommerce? =
-Yes. The badge appears automatically on product pages and works perfectly with variable products.
+= What format should I use for the date? =
 
-= Can I disable the badge? =
-Yes — just add `badge="no"`:
-`[gtg_time date="2025-12-25 15:00:00" badge="no"]`
+Use UTC time in this format: `YYYY-MM-DD HH:MM:SS`
+Example: `2025-12-25 15:00:00`
 
-= Is there a Gutenberg block? =
-Yes! Search for “Local Time” when adding a block.
+= Can I customize the output format? =
+
+Yes! Use the `format` parameter:
+`[gtg_time date="2025-12-25 15:00:00" format="F j, Y \a\t g:i A"]`
+
+See [PHP date formats](https://www.php.net/manual/en/datetime.format.php) for options.
+
+= Does this work with Gutenberg? =
+
+Yes! Search for "Local Time" in the block inserter.
+
+= Can I remove the badge styling? =
+
+Yes! Use `style="plain"`:
+`[gtg_time date="2025-12-25 15:00:00" style="plain"]`
 
 == Screenshots ==
 
-1. Beautiful badge on the frontend (free version)
-2. Live shortcode previews inside the plugin dashboard
-3. Gutenberg block in the editor
-4. Free vs Pro comparison table
-5. Example countdown in Pro version (coming soon)
+1. Beautiful purple badge with hover effect
+2. Gutenberg block editor
+3. Modern admin dashboard
+4. Shortcode examples
+5. Pro features overview
 
 == Changelog ==
 
-= 2.2.0 – December 2025 =
-- Brand new purple design (#6952f4)
-- Live badge preview in admin dashboard
-- Gutenberg block improvements
-- Faster timezone detection
-- Full compatibility with WordPress 6.8
+= 2.3.0 - February 7, 2026 =
+* NEW: Modern admin dashboard with statistics
+* NEW: Beautiful purple gradient badge styling
+* NEW: Hover effects on time badges
+* IMPROVED: Better cookie handling for timezone storage
+* IMPROVED: Faster JavaScript initialization
+* IMPROVED: Mobile responsive admin interface
+* UPDATED: Tested up to WordPress 6.8
 
-= 2.0.0 – November 2025 =
-- Complete rewrite: lighter, faster, Gutenberg-first
-- Conditional JavaScript loading (perfect PageSpeed scores)
-- Beautiful default badge styling
+= 2.2.0 =
+* Added Gutenberg block support
+* Improved timezone detection
+* Bug fixes and performance improvements
 
-= 1.0.0 – 2024 =
-- Initial release
+= 2.1.0 =
+* Initial public release
 
 == Upgrade Notice ==
 
-= 2.2.0 =
-Major design update + live badge preview in admin. All existing shortcodes continue to work perfectly.
+= 2.3.0 =
+Major UI upgrade with modern dashboard and beautiful badge styling. Recommended update for all users!
