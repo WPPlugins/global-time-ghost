@@ -1,9 +1,12 @@
 <?php
+
+// v3 review boost (since 2.4.1)
+require_once plugin_dir_path( __FILE__ ) . 'includes/v3-review-boost.php';
 /**
  * Plugin Name: Global Time Ghost – Local Time Converter
  * Plugin URI:  https://wordpress.org/plugins/global-time-ghost/
  * Description: Show any UTC time in the visitor's real local timezone. Gutenberg block + shortcode. Works everywhere. ~4 KB.
- * Version:     2.4.0
+ * Version:     2.5.0
  * Author:      PluginJoy
  * Author URI:  https://pluginjoy.com
  * License:     GPL-2.0-or-later
@@ -15,7 +18,7 @@
 
 if (!defined('ABSPATH')) exit;
 
-define('GTG_VERSION', '2.4.0');
+define('GTG_VERSION', '2.5.0');
 define('GTG_FILE', __FILE__);
 define('GTG_DIR', plugin_dir_path(__FILE__));
 define('GTG_URL', plugin_dir_url(__FILE__));
@@ -52,7 +55,7 @@ class Global_Time_Ghost {
 
     public function action_links($links) {
         $extra = [
-            '<a href="' . esc_url(admin_url('options-general.php?page=global-time-ghost')) . '">' . esc_html__('Settings', 'global-time-ghost') . '</a>',
+            '<a href="' . esc_url(admin_url('admin.php?page=global-time-ghost')) . '">' . esc_html__('Settings', 'global-time-ghost') . '</a>',
             '<a href="' . esc_url(GTG_PRO_URL) . '" target="_blank" style="color:#9333ea;font-weight:600;">' . esc_html__('Get Pro', 'global-time-ghost') . '</a>',
         ];
         return array_merge($extra, $links);
@@ -158,13 +161,14 @@ class Global_Time_Ghost {
     }
 
     public function admin_menu() {
-        add_submenu_page(
-            'options-general.php',
+        add_menu_page(
             'Global Time Ghost',
             'Global Time Ghost',
             'manage_options',
             'global-time-ghost',
-            [$this, 'admin_page']
+            [$this, 'admin_page'],
+            'dashicons-clock',
+            81
         );
     }
 
@@ -177,7 +181,7 @@ class Global_Time_Ghost {
         $screen = get_current_screen();
         if (!$screen) return;
         // Only on the GTG settings page and Plugins screen.
-        $allowed = ['settings_page_global-time-ghost', 'plugins'];
+        $allowed = ['toplevel_page_global-time-ghost', 'plugins'];
         if (!in_array($screen->id, $allowed, true)) return;
 
         $install = (int) get_option('gtg_install_time', time());
