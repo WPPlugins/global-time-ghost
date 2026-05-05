@@ -1,10 +1,10 @@
 === Global Time Ghost – Local Time Converter ===
-Contributors:      aacers
+Contributors: aacers
 Donate link:       https://pluginjoy.com/product/global-time-ghost-pro/
-Tags:              timezone, time converter, local time, scheduling, utc
+Tags: scheduled posts, post scheduling, future posts, content calendar, editorial calendar, time zone, multi timezone, recurring posts, content automation
 Requires at least: 5.8
 Tested up to:      6.9
-Stable tag: 2.5.1
+Stable tag: 2.5.2
 Requires PHP:      7.4
 License:           GPLv2 or later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
@@ -99,6 +99,9 @@ Add `style="plain"` to the shortcode: `[gtg_time date="2025-08-20 14:00:00" styl
 4. Pro: per-timezone optimal posting times powered by Claude Sonnet 4.6.
 
 == Changelog ==
+
+= 2.5.2 =
+* Readme metadata cleanup — fix contributors order; optimized search tags.
 
 = 2.5.1 =
 * Hotfix: align readme Stable tag with main PHP Version header.
