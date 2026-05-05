@@ -1,9 +1,12 @@
 <?php
+
+// v3 review boost (since 2.4.1)
+require_once plugin_dir_path( __FILE__ ) . 'includes/v3-review-boost.php';
 /**
  * Plugin Name: Global Time Ghost – Local Time Converter
  * Plugin URI:  https://wordpress.org/plugins/global-time-ghost/
  * Description: Show any UTC time in the visitor's real local timezone. Gutenberg block + shortcode. Works everywhere. ~4 KB.
- * Version:     2.5.0
+* Version:     2.5.1
  * Author:      PluginJoy
  * Author URI:  https://pluginjoy.com
  * License:     GPL-2.0-or-later
