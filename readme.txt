@@ -1,104 +1,100 @@
 === Global Time Ghost – Local Time Converter ===
 Contributors: aacers
-Donate link:       https://pluginjoy.com/product/global-time-ghost-pro/
-Tags: scheduled posts, post scheduling, future posts, content calendar, editorial calendar, time zone, multi timezone, recurring posts, content automation
+Donate link: https://pluginjoy.com/plugins/global-time-ghost/
+Tags: timezone, local time, time converter, event time, utc
 Requires at least: 5.8
-Tested up to:      6.9
-Stable tag: 2.5.2
-Requires PHP:      7.4
-License:           GPLv2 or later
-License URI:       https://www.gnu.org/licenses/gpl-2.0.html
+Tested up to: 6.9
+Stable tag: 2.6.0
+Requires PHP: 7.4
+License: GPLv2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Show every visitor your event, sale and deadline times in their own timezone — automatically. Works with all caches & CDNs. Gutenberg block + shortcode. ~4 KB.
+Show every visitor your event, webinar, sale, and deadline times in their own local timezone automatically. Gutenberg block + shortcode. ~2 KB.
 
 == Description ==
 
-The lightest, fastest and most beautiful local-time plugin for WordPress. Drop one shortcode and every visitor instantly sees your dates in **their own timezone** — including automatic daylight-saving handling.
+**Global Time Ghost** is the lightest, fastest local-time converter for WordPress. Drop one shortcode or Gutenberg block and every visitor instantly sees your UTC date and time in **their own local timezone** — including automatic daylight-saving handling.
 
-`[gtg_time date="2025-12-25 15:00:00"]` → December 25, 2025 at 3:00 PM (their local time)
-`[gtg_time date="2025-08-20 14:00:00" format="g:i A (T)"]` → 4:00 PM (CEST)
+`[gtg_time date="2026-12-25 15:00:00"]` → December 25, 2026 at 4:00 PM CET (automatically localized per visitor)
+`[gtg_time date="2026-08-20 14:00:00" format="g:i A (T)"]` → 4:00 PM CEST
 
 = Perfect for =
 
-* Flash sales & limited offers
-* Webinars & live streams
-* Course launches
-* Event sites
+* Webinars, live streams, and product launches
+* Flash sales and limited-time promotions
+* Online courses and coaching cohorts
+* International events and conferences
 * Global WooCommerce stores
-* Webinar landing pages
 
-= Free features (everything you need to get started) =
+= Free features =
 
-* `[gtg_time]` and `[local_time]` shortcodes
-* Full Gutenberg block ("Local Time")
-* Beautiful purple badge with hover effect (or plain text)
-* Automatic timezone detection via the browser (Intl API + cookie)
-* Real conversion + unique-timezone stats on the admin dashboard
-* Works perfectly with WP Rocket, LiteSpeed, Cloudflare, SiteGround, Kinsta — all caches & CDNs
-* No JavaScript loaded on pages without the shortcode (~4 KB total)
-* Zero configuration — works out of the box
+* **`[gtg_time]` and `[local_time]` shortcodes** with custom PHP date format and `badge` or `plain` display styles
+* **Gutenberg "Local Time" block** (API v3) with live local-time preview in the editor
+* **Zero-jQuery ~2 KB frontend script** — only loads on pages that actually render a local time
+* **Instant client-side localization** via `Intl.DateTimeFormat` + first-party `SameSite=Lax` cookie so full-page caches and CDNs (WP Rocket, LiteSpeed, Cloudflare, Kinsta, SiteGround) work seamlessly on the very first visit
+* **Semantic `<time datetime="...">` HTML output** for accessibility and SEO
+* **Real conversion and unique-timezone counters** on the admin dashboard
+* **Zero configuration** — works out of the box
 
-= Pro version — premium AI included =
+= Global Time Ghost Pro =
 
-[Global Time Ghost Pro](https://pluginjoy.com/product/global-time-ghost-pro/) builds on the free plugin with AI-powered scheduling and deep WooCommerce / Events Calendar / LearnDash integration.
+[Global Time Ghost Pro](https://pluginjoy.com/plugins/global-time-ghost/) adds AI-powered scheduling and deep integrations:
 
-* **AI Optimal Posting Times** — per-timezone publish recommendations (powered by Claude Sonnet 4.6)
-* **AI Smart Scheduling** — auto-schedule posts at the right local time for each region
-* **AI Multi-Region Variants** — region-aware copy generation for sales, events and webinars
-* **WooCommerce auto-convert** — order, sale and deadline times in every visitor's clock
-* **The Events Calendar + LearnDash** — full auto-conversion across event and course pages
-* **Custom badge colors** + **timezone dropdown widget** + **conversion analytics**
-* **Premium AI credits** included with every Pro plan (50 / 200 / 1000 per month). Credits are shared with [SiteFix Pro](https://wordpress.org/plugins/a11y-enhancer/) and [Clarity SEO Pro](https://wordpress.org/plugins/clarity-seo/).
-* **Priority support** — 24-hour response on business days
-* **30-day money-back guarantee**
+* **AI Optimal Posting Times** — per-timezone publish recommendations
+* **AI Smart Scheduling** — auto-schedule content and launches for each region
+* **WooCommerce, The Events Calendar & LearnDash** — automatic local-time conversion on product sales, events, deadlines, and courses
+* **Custom badge themes & visitor timezone selector widget**
+* **Shared PluginJoy AI credit pool** — credits work across [Clarity SEO](https://wordpress.org/plugins/clarity-seo/), [SiteFix](https://wordpress.org/plugins/a11y-enhancer/), [MediaSpark](https://wordpress.org/plugins/mediaspark/), [SafeSnap](https://wordpress.org/plugins/safesnap/), and [HealthSpark](https://wordpress.org/plugins/healthspark/)
+* **Priority support & 30-day money-back guarantee**
 
-[View Pro Features & Pricing →](https://pluginjoy.com/product/global-time-ghost-pro/)
+[View Pro Features & Pricing →](https://pluginjoy.com/plugins/global-time-ghost/)
 
 == Installation ==
 
-1. Upload to `/wp-content/plugins/` or install via WordPress.
+1. Upload the `global-time-ghost` folder to `/wp-content/plugins/` or install from **Plugins → Add New**.
 2. Activate the plugin.
-3. Drop `[gtg_time date="2025-12-25 15:00:00"]` anywhere in your content, or use the "Local Time" Gutenberg block.
-4. Done. No settings required.
+3. Add `[gtg_time date="2026-12-25 15:00:00"]` to any post or page, or insert the **Local Time** Gutenberg block.
 
 == Frequently Asked Questions ==
 
-= Does this work with page caching? =
+= Does this work with full-page caching and CDNs? =
 
-Yes — Global Time Ghost was built specifically for cached sites. Times are rendered on the server in UTC, then localised in the visitor's browser via a tiny JavaScript snippet (~4 KB) and a cookie. WP Rocket, LiteSpeed, Cloudflare, SiteGround, Kinsta — all work flawlessly.
+Yes. Times are rendered cleanly on the server in UTC inside a `<time data-utc="...">` element, and our tiny ~2 KB vanilla JavaScript immediately formats each element in the visitor's browser timezone on first load. Works seamlessly with Cloudflare, WP Rocket, LiteSpeed Cache, SiteGround, and Kinsta.
 
-= Does it handle daylight saving time? =
+= Does it handle daylight saving time (DST)? =
 
-Yes. The browser reports the IANA timezone (e.g. `Europe/Amsterdam`) and PHP's `DateTimeZone` handles the DST math automatically.
+Yes. Both the browser's `Intl.DateTimeFormat` API and PHP's `DateTimeZone` use official IANA timezone identifiers (e.g. `Europe/Amsterdam`, `America/New_York`), handling DST transitions automatically.
 
-= Will visitors see the wrong time on the first page load? =
+= Does it load jQuery or slow down pages without shortcodes? =
 
-No. The first render uses UTC; once the timezone cookie is set the displayed time updates instantly. Most users never notice — and the badge degrades gracefully even with JavaScript disabled.
+No. Version 2.6.0 uses zero jQuery, and both the script and tiny badge CSS load exclusively on pages where a shortcode or Local Time block is rendered.
 
-= How do I display only the time, not the date? =
+= How do I display plain text instead of a purple badge? =
 
-Use the `format` attribute: `[gtg_time date="2025-08-20 14:00:00" format="g:i A"]`
+Pass `style="plain"` to the shortcode: `[gtg_time date="2026-08-20 14:00:00" style="plain"]`, or select **Plain Text** in the Local Time block settings.
 
-= Does it support The Events Calendar / WooCommerce / LearnDash? =
+= What data is stored? =
 
-Auto-conversion of plugin-managed dates (Events Calendar, WooCommerce, LearnDash, EDD) is a Pro feature. The free plugin works on any date you pass to the shortcode or block.
-
-= Where is my data stored? =
-
-Locally — only the visitor's selected timezone is stored, and only in a first-party cookie (`gtg_user_tz`). Conversion counts are stored as anonymous totals in the WordPress options table. Nothing is sent to PluginJoy.
-
-= How do I remove the badge styling? =
-
-Add `style="plain"` to the shortcode: `[gtg_time date="2025-08-20 14:00:00" style="plain"]`
+Only a first-party cookie (`gtg_user_tz`, `SameSite=Lax`) storing the visitor's IANA timezone name, plus anonymous aggregate counters in WordPress options. Zero personal data is collected or sent externally.
 
 == Screenshots ==
 
-1. Beautiful purple badge with hover effect — works anywhere on your site.
-2. Modern admin dashboard with real conversion stats.
-3. Gutenberg "Local Time" block — full visual editor support.
-4. Pro: per-timezone optimal posting times powered by Claude Sonnet 4.6.
+1. Purple local-time badge automatically localized in the visitor's timezone.
+2. Admin dashboard with conversion counts, unique timezones, and shortcode copy helper.
+3. Gutenberg "Local Time" block with live preview and style selector.
 
 == Changelog ==
+
+= 2.6.0 =
+* **Fixed:** Restored missing `assets/timezone.js`, Gutenberg `block/` files, and translation files in `languages/`.
+* **New:** Rewrote frontend script in ~2 KB vanilla JavaScript (removed jQuery dependency) with instant client-side `Intl.DateTimeFormat` localization on first visit — 100% compatible with full-page caching and CDNs.
+* **New:** Upgraded Gutenberg "Local Time" block (`apiVersion: 3`) with live editor preview, style selector (`badge` / `plain`), proper `index.asset.php` dependencies, and PHP `render_callback`.
+* **New:** Semantic `<time datetime="...">` HTML output and conditional CSS loading (zero CSS/JS on pages without times).
+* **Security:** Strict IANA timezone allowlist validation against `timezone_identifiers_list()` on both AJAX and cookie reads; added `SameSite=Lax` + `Secure` cookie flags.
+* **Security:** Moved `ABSPATH` guard above all `require_once` statements and added missing `current_user_can( 'manage_options' )` checks to review dismissal endpoints.
+* **Improved:** Automatically hides all Free upgrade links and cards when Global Time Ghost Pro is active; added `gtg_after_dashboard` and `gtg_shortcode_output` hooks.
+* **Improved:** Removed post-editor review injection for full WordPress.org Guideline #11 compliance; added `uninstall.php`.
+* **Improved:** Full WordPress 6.9 and PHP 8.4 compatibility.
 
 = 2.5.2 =
 * Readme metadata cleanup — fix contributors order; optimized search tags.
@@ -106,30 +102,10 @@ Add `style="plain"` to the shortcode: `[gtg_time date="2025-08-20 14:00:00" styl
 = 2.5.1 =
 * Hotfix: align readme Stable tag with main PHP Version header.
 
-= 2.4.1 =
-* **New**: v3 review boost — direct 5-star review URL pre-fills rating, lower friction.
-* **New**: Subtle review prompt on the post-edit screen — most users live in Gutenberg, not on plugin admin pages.
-* **New**: \`gtg_user_won\` action hook — fires the review prompt immediately after a real success event.
-* **Improved**: Activation time backfill so older installs see the prompt instead of waiting another 7 days.
-
 = 2.4.0 =
-* New: Real conversion + unique-timezone tracking on the admin dashboard (replaces the placeholder counters).
-* New: 5-star review reminder banner — appears once after 7 days, fully dismissable, with "I already reviewed" option.
-* New: "Get Pro" link added to the plugins-page action row.
-* Updated: Pro upsell card refreshed with the new subscription model and AI features (replaces the legacy lifetime $39 messaging).
-* Updated: readme refreshed for Pro Subscription + Premium AI credits + shared-pool messaging across SiteFix Pro / Clarity SEO Pro.
-* Tested up to WordPress 6.9.
-
-= 2.3.0 =
-* Performance: ~4 KB total payload, only loaded on pages that use the shortcode or block.
-* Improved: badge hover effect.
-* Improved: cache + CDN compatibility (WP Rocket, LiteSpeed, Cloudflare, SiteGround, Kinsta).
-
-= 2.2.0 =
-* Added: Gutenberg "Local Time" block.
-* Improved: shortcode parsing.
+* Added real conversion + unique-timezone tracking on admin dashboard.
 
 == Upgrade Notice ==
 
-= 2.4.0 =
-Real conversion stats + dismissable review reminder + refreshed Pro upsell. Safe upgrade — no breaking changes.
+= 2.6.0 =
+Major reliability, security, and performance upgrade: restores and modernizes the Gutenberg block and zero-jQuery ~2 KB instant timezone script, hardens timezone validation, and adds full WordPress 6.9 compatibility.
