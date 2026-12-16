@@ -1,0 +1,195 @@
+# Copyright (C) 2026 PluginJoy by SiteBirds
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: global-time-ghost 2.6.1\n"
+"Report-Msgid-Bugs-To: https://pluginjoy.com/support/\n"
+"POT-Creation-Date: 2026-12-16 10:01+0000\n"
+"PO-Revision-Date: 2026-12-16 10:01+0000\n"
+"Last-Translator: PluginJoy by SiteBirds <hello@sitebirds.com>\n"
+"Language-Team: Tiếng Việt <hello@sitebirds.com>\n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: global-time-ghost\n"
+
+#: global-time-ghost.php:121
+msgid "Settings"
+msgstr "Cài đặt"
+
+#: global-time-ghost.php:125
+msgid "Get Pro"
+msgstr "Nâng cấp Pro"
+
+#: global-time-ghost.php:224
+msgid "Invalid timezone."
+msgstr "Múi giờ không hợp lệ."
+
+#: global-time-ghost.php:386 global-time-ghost.php:387
+#: global-time-ghost.php:495
+msgid "Global Time Ghost"
+msgstr "Global Time Ghost"
+
+#: global-time-ghost.php:415
+msgid "Loving Global Time Ghost?"
+msgstr "Bạn thích Global Time Ghost chứ?"
+
+#: global-time-ghost.php:419
+#, php-format
+msgid "You've been using it for %d days — a quick review on WordPress.org helps other WordPress site owners discover the plugin."
+msgstr "Bạn đã sử dụng plugin này được %d ngày — một đánh giá nhanh trên WordPress.org sẽ giúp các chủ trang web WordPress khác khám phá ra nó."
+
+#: global-time-ghost.php:425 global-time-ghost.php:601
+msgid "Leave a review"
+msgstr "Để lại đánh giá"
+
+#: global-time-ghost.php:426
+msgid "I already reviewed"
+msgstr "Tôi đã đánh giá rồi"
+
+#: global-time-ghost.php:427
+msgid "Dismiss"
+msgstr "Bỏ qua"
+
+#: global-time-ghost.php:459 global-time-ghost.php:472
+msgid "Unauthorized"
+msgstr "Không có quyền truy cập"
+
+#: global-time-ghost.php:484
+msgid "Unauthorized access."
+msgstr "Truy cập trái phép."
+
+#: global-time-ghost.php:496
+msgid "Show times in every visitor's local timezone"
+msgstr "Hiển thị thời gian theo đúng múi giờ địa phương của từng khách truy cập"
+
+#: global-time-ghost.php:498
+msgid "PRO"
+msgstr "PRO"
+
+#: global-time-ghost.php:498
+msgid "Free"
+msgstr "Miễn phí"
+
+#: global-time-ghost.php:507
+msgid "Active Conversions"
+msgstr "Lượt chuyển đổi đang hoạt động"
+
+#: global-time-ghost.php:515
+msgid "Unique Timezones"
+msgstr "Múi giờ duy nhất"
+
+#: global-time-ghost.php:523
+msgid "Days Active"
+msgstr "Số ngày hoạt động"
+
+#: global-time-ghost.php:530
+msgid "Quick Start"
+msgstr "Bắt đầu nhanh"
+
+#: global-time-ghost.php:531
+msgid "Use the shortcode anywhere on your site:"
+msgstr "Sử dụng shortcode ở bất kỳ đâu trên trang web của bạn:"
+
+#: global-time-ghost.php:535
+msgid "Copy"
+msgstr "Sao chép"
+
+#: global-time-ghost.php:538
+msgid "Examples:"
+msgstr "Ví dụ:"
+
+#: global-time-ghost.php:540
+msgid "Default format with badge"
+msgstr "Định dạng mặc định có huy hiệu"
+
+#: global-time-ghost.php:541
+msgid "Custom time-only format"
+msgstr "Định dạng tùy chỉnh chỉ hiển thị giờ"
+
+#: global-time-ghost.php:542
+msgid "Plain inline text (no badge)"
+msgstr "Văn bản nội tuyến thuần (không huy hiệu)"
+
+#: global-time-ghost.php:545
+msgid "Gutenberg Block:"
+msgstr "Khối Gutenberg:"
+
+#: global-time-ghost.php:550
+#, php-format
+msgid "Search for %s in the WordPress block inserter to add a live-preview local time block."
+msgstr "Tìm %s trong trình chèn khối WordPress để thêm khối giờ địa phương có xem trước trực tiếp."
+
+#: global-time-ghost.php:570
+msgid "Upgrade to Global Time Ghost Pro"
+msgstr "Nâng cấp lên Global Time Ghost Pro"
+
+#: global-time-ghost.php:571
+msgid "Premium AI included"
+msgstr "Tích hợp sẵn AI cao cấp"
+
+#: global-time-ghost.php:574
+msgid "Stop fighting timezones — start converting them."
+msgstr "Ngừng vật lộn với múi giờ — hãy bắt đầu chuyển đổi chúng."
+
+#: global-time-ghost.php:575
+msgid "Pro adds AI Optimal Posting Times, Smart Scheduling, deep WooCommerce / Events Calendar / LearnDash integration, custom badge styling, and timezone conversion analytics."
+msgstr "Bản Pro bổ sung Thời điểm đăng bài tối ưu bằng AI, Lên lịch thông minh, tích hợp sâu WooCommerce / The Events Calendar / LearnDash, tùy chỉnh giao diện huy hiệu và phân tích chuyển đổi múi giờ."
+
+#: global-time-ghost.php:579
+msgid "AI Optimal Posting Times"
+msgstr "Thời điểm đăng bài tối ưu AI"
+
+#: global-time-ghost.php:579
+msgid "per-timezone publish recommendations"
+msgstr "gợi ý khung giờ xuất bản theo từng múi giờ"
+
+#: global-time-ghost.php:580
+msgid "AI Smart Scheduling"
+msgstr "Lên lịch thông minh AI"
+
+#: global-time-ghost.php:580
+msgid "schedule launches for each global region"
+msgstr "lên lịch ra mắt cho từng khu vực toàn cầu"
+
+#: global-time-ghost.php:581
+msgid "WooCommerce + Events Calendar + LearnDash"
+msgstr "WooCommerce + Events Calendar + LearnDash"
+
+#: global-time-ghost.php:581
+msgid "auto-convert sale, event, deadline, and course times"
+msgstr "tự động chuyển đổi giờ khuyến mãi, sự kiện, hạn chót và khóa học"
+
+#: global-time-ghost.php:582
+msgid "Custom badge themes + visitor timezone switcher widget"
+msgstr "Giao diện huy hiệu tùy chỉnh + tiện ích chọn múi giờ cho khách"
+
+#: global-time-ghost.php:583
+msgid "Shared PluginJoy AI credits & Priority support"
+msgstr "Tín dụng AI PluginJoy dùng chung & Hỗ trợ ưu tiên"
+
+#: global-time-ghost.php:587
+msgid "30-day money-back guarantee. No third-party API keys needed."
+msgstr "Cam kết hoàn tiền 30 ngày. Không cần khóa API của bên thứ ba."
+
+#: global-time-ghost.php:591
+msgid "View Pro Features & Pricing →"
+msgstr "Xem tính năng & bảng giá Pro →"
+
+#: global-time-ghost.php:597
+msgid "Tips & Documentation"
+msgstr "Mẹo & Tài liệu"
+
+#: global-time-ghost.php:599
+msgid "Plugin Documentation"
+msgstr "Tài liệu Plugin"
+
+#: global-time-ghost.php:600
+msgid "Support Forum"
+msgstr "Diễn đàn hỗ trợ"
+
+#: global-time-ghost.php:613
+msgid "Copied!"
+msgstr "Đã sao chép!"

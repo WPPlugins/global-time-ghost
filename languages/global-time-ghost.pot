@@ -1,22 +1,204 @@
-# Global Time Ghost translation template
-# Copyright (C) 2024 PluginJoy
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the global-time-ghost package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: Global Time Ghost 2.3.0\n"
-"Report-Msgid-Bugs-To: https://pluginjoy.com/support\n"
-"POT-Creation-Date: 2026-02-09 13:30+0000\n"
+"Project-Id-Version: global-time-ghost 2.6.1\n"
+"Report-Msgid-Bugs-To: https://pluginjoy.com/support/\n"
+"POT-Creation-Date: 2026-12-16 10:17+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: block/index.js
-msgid "Local Time"
+#: global-time-ghost.php:121
+msgid "Settings"
 msgstr ""
 
-#: block/index.js
-msgid "UTC Date & Time (e.g. 2025-12-25 15:00:00)"
+#: global-time-ghost.php:125
+msgid "Get Pro"
 msgstr ""
 
-#: block/index.js
-msgid "PHP date format (optional)"
+#: global-time-ghost.php:224
+msgid "Invalid timezone."
+msgstr ""
+
+#: global-time-ghost.php:386 global-time-ghost.php:387
+#: global-time-ghost.php:495
+msgid "Global Time Ghost"
+msgstr ""
+
+#: global-time-ghost.php:415
+msgid "Loving Global Time Ghost?"
+msgstr ""
+
+#: global-time-ghost.php:419
+#, php-format
+msgid ""
+"You've been using it for %d days — a quick review on WordPress.org helps "
+"other WordPress site owners discover the plugin."
+msgstr ""
+
+#: global-time-ghost.php:425 global-time-ghost.php:601
+msgid "Leave a review"
+msgstr ""
+
+#: global-time-ghost.php:426
+msgid "I already reviewed"
+msgstr ""
+
+#: global-time-ghost.php:427
+msgid "Dismiss"
+msgstr ""
+
+#: global-time-ghost.php:459 global-time-ghost.php:472
+msgid "Unauthorized"
+msgstr ""
+
+#: global-time-ghost.php:484
+msgid "Unauthorized access."
+msgstr ""
+
+#: global-time-ghost.php:496
+msgid "Show times in every visitor's local timezone"
+msgstr ""
+
+#: global-time-ghost.php:498
+msgid "PRO"
+msgstr ""
+
+#: global-time-ghost.php:498
+msgid "Free"
+msgstr ""
+
+#: global-time-ghost.php:507
+msgid "Active Conversions"
+msgstr ""
+
+#: global-time-ghost.php:515
+msgid "Unique Timezones"
+msgstr ""
+
+#: global-time-ghost.php:523
+msgid "Days Active"
+msgstr ""
+
+#: global-time-ghost.php:530
+msgid "Quick Start"
+msgstr ""
+
+#: global-time-ghost.php:531
+msgid "Use the shortcode anywhere on your site:"
+msgstr ""
+
+#: global-time-ghost.php:535
+msgid "Copy"
+msgstr ""
+
+#: global-time-ghost.php:538
+msgid "Examples:"
+msgstr ""
+
+#: global-time-ghost.php:540
+msgid "Default format with badge"
+msgstr ""
+
+#: global-time-ghost.php:541
+msgid "Custom time-only format"
+msgstr ""
+
+#: global-time-ghost.php:542
+msgid "Plain inline text (no badge)"
+msgstr ""
+
+#: global-time-ghost.php:545
+msgid "Gutenberg Block:"
+msgstr ""
+
+#: global-time-ghost.php:550
+#, php-format
+msgid ""
+"Search for %s in the WordPress block inserter to add a live-preview local "
+"time block."
+msgstr ""
+
+#: global-time-ghost.php:570
+msgid "Upgrade to Global Time Ghost Pro"
+msgstr ""
+
+#: global-time-ghost.php:571
+msgid "Premium AI included"
+msgstr ""
+
+#: global-time-ghost.php:574
+msgid "Stop fighting timezones — start converting them."
+msgstr ""
+
+#: global-time-ghost.php:575
+msgid ""
+"Pro adds AI Optimal Posting Times, Smart Scheduling, deep WooCommerce / "
+"Events Calendar / LearnDash integration, custom badge styling, and timezone "
+"conversion analytics."
+msgstr ""
+
+#: global-time-ghost.php:579
+msgid "AI Optimal Posting Times"
+msgstr ""
+
+#: global-time-ghost.php:579
+msgid "per-timezone publish recommendations"
+msgstr ""
+
+#: global-time-ghost.php:580
+msgid "AI Smart Scheduling"
+msgstr ""
+
+#: global-time-ghost.php:580
+msgid "schedule launches for each global region"
+msgstr ""
+
+#: global-time-ghost.php:581
+msgid "WooCommerce + Events Calendar + LearnDash"
+msgstr ""
+
+#: global-time-ghost.php:581
+msgid "auto-convert sale, event, deadline, and course times"
+msgstr ""
+
+#: global-time-ghost.php:582
+msgid "Custom badge themes + visitor timezone switcher widget"
+msgstr ""
+
+#: global-time-ghost.php:583
+msgid "Shared PluginJoy AI credits & Priority support"
+msgstr ""
+
+#: global-time-ghost.php:587
+msgid "30-day money-back guarantee. No third-party API keys needed."
+msgstr ""
+
+#: global-time-ghost.php:591
+msgid "View Pro Features & Pricing →"
+msgstr ""
+
+#: global-time-ghost.php:597
+msgid "Tips & Documentation"
+msgstr ""
+
+#: global-time-ghost.php:599
+msgid "Plugin Documentation"
+msgstr ""
+
+#: global-time-ghost.php:600
+msgid "Support Forum"
+msgstr ""
+
+#: global-time-ghost.php:613
+msgid "Copied!"
 msgstr ""

@@ -1,0 +1,195 @@
+# Copyright (C) 2026 PluginJoy by SiteBirds
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: global-time-ghost 2.6.1\n"
+"Report-Msgid-Bugs-To: https://pluginjoy.com/support/\n"
+"POT-Creation-Date: 2026-12-16 10:01+0000\n"
+"PO-Revision-Date: 2026-12-16 10:01+0000\n"
+"Last-Translator: PluginJoy by SiteBirds <hello@sitebirds.com>\n"
+"Language-Team: Українська <hello@sitebirds.com>\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
+"X-Domain: global-time-ghost\n"
+
+#: global-time-ghost.php:121
+msgid "Settings"
+msgstr "Налаштування"
+
+#: global-time-ghost.php:125
+msgid "Get Pro"
+msgstr "Отримати Pro"
+
+#: global-time-ghost.php:224
+msgid "Invalid timezone."
+msgstr "Недійсний часовий пояс."
+
+#: global-time-ghost.php:386 global-time-ghost.php:387
+#: global-time-ghost.php:495
+msgid "Global Time Ghost"
+msgstr "Global Time Ghost"
+
+#: global-time-ghost.php:415
+msgid "Loving Global Time Ghost?"
+msgstr "Подобається Global Time Ghost?"
+
+#: global-time-ghost.php:419
+#, php-format
+msgid "You've been using it for %d days — a quick review on WordPress.org helps other WordPress site owners discover the plugin."
+msgstr "Ви користуєтеся ним уже %d дн. — короткий відгук на WordPress.org допоможе іншим власникам сайтів WordPress знайти цей плагін."
+
+#: global-time-ghost.php:425 global-time-ghost.php:601
+msgid "Leave a review"
+msgstr "Залишити відгук"
+
+#: global-time-ghost.php:426
+msgid "I already reviewed"
+msgstr "Я вже залишив(-ла) відгук"
+
+#: global-time-ghost.php:427
+msgid "Dismiss"
+msgstr "Закрити"
+
+#: global-time-ghost.php:459 global-time-ghost.php:472
+msgid "Unauthorized"
+msgstr "Немає доступу"
+
+#: global-time-ghost.php:484
+msgid "Unauthorized access."
+msgstr "Неавторизований доступ."
+
+#: global-time-ghost.php:496
+msgid "Show times in every visitor's local timezone"
+msgstr "Показуйте час у локальному часовому поясі кожного відвідувача"
+
+#: global-time-ghost.php:498
+msgid "PRO"
+msgstr "PRO"
+
+#: global-time-ghost.php:498
+msgid "Free"
+msgstr "Безкоштовно"
+
+#: global-time-ghost.php:507
+msgid "Active Conversions"
+msgstr "Активні конвертації"
+
+#: global-time-ghost.php:515
+msgid "Unique Timezones"
+msgstr "Унікальні часові пояси"
+
+#: global-time-ghost.php:523
+msgid "Days Active"
+msgstr "Днів активності"
+
+#: global-time-ghost.php:530
+msgid "Quick Start"
+msgstr "Швидкий старт"
+
+#: global-time-ghost.php:531
+msgid "Use the shortcode anywhere on your site:"
+msgstr "Використовуйте шорткод у будь-якому місці сайту:"
+
+#: global-time-ghost.php:535
+msgid "Copy"
+msgstr "Копіювати"
+
+#: global-time-ghost.php:538
+msgid "Examples:"
+msgstr "Приклади:"
+
+#: global-time-ghost.php:540
+msgid "Default format with badge"
+msgstr "Стандартний формат із бейджем"
+
+#: global-time-ghost.php:541
+msgid "Custom time-only format"
+msgstr "Власний формат лише з часом"
+
+#: global-time-ghost.php:542
+msgid "Plain inline text (no badge)"
+msgstr "Звичайний вбудований текст (без бейджа)"
+
+#: global-time-ghost.php:545
+msgid "Gutenberg Block:"
+msgstr "Блок Gutenberg:"
+
+#: global-time-ghost.php:550
+#, php-format
+msgid "Search for %s in the WordPress block inserter to add a live-preview local time block."
+msgstr "Знайдіть %s у панелі додавання блоків WordPress, щоб вставити блок локального часу з живим попереднім переглядом."
+
+#: global-time-ghost.php:570
+msgid "Upgrade to Global Time Ghost Pro"
+msgstr "Оновитися до Global Time Ghost Pro"
+
+#: global-time-ghost.php:571
+msgid "Premium AI included"
+msgstr "Преміальний ШІ у комплекті"
+
+#: global-time-ghost.php:574
+msgid "Stop fighting timezones — start converting them."
+msgstr "Годі боротися з часовими поясами — почніть конвертувати їх."
+
+#: global-time-ghost.php:575
+msgid "Pro adds AI Optimal Posting Times, Smart Scheduling, deep WooCommerce / Events Calendar / LearnDash integration, custom badge styling, and timezone conversion analytics."
+msgstr "Pro додає оптимальний час публікації з ШІ, розумне планування, глибоку інтеграцію з WooCommerce / Events Calendar / LearnDash, власні стилі бейджів та аналітику конвертації часових поясів."
+
+#: global-time-ghost.php:579
+msgid "AI Optimal Posting Times"
+msgstr "Оптимальний час публікації з ШІ"
+
+#: global-time-ghost.php:579
+msgid "per-timezone publish recommendations"
+msgstr "рекомендації щодо публікацій для кожного часового поясу"
+
+#: global-time-ghost.php:580
+msgid "AI Smart Scheduling"
+msgstr "Розумне ШІ-планування"
+
+#: global-time-ghost.php:580
+msgid "schedule launches for each global region"
+msgstr "плануйте запуски для кожного регіону світу"
+
+#: global-time-ghost.php:581
+msgid "WooCommerce + Events Calendar + LearnDash"
+msgstr "WooCommerce + Events Calendar + LearnDash"
+
+#: global-time-ghost.php:581
+msgid "auto-convert sale, event, deadline, and course times"
+msgstr "автоконвертація часу розпродажів, подій, дедлайнів і курсів"
+
+#: global-time-ghost.php:582
+msgid "Custom badge themes + visitor timezone switcher widget"
+msgstr "Власні теми бейджів + віджет перемикача часового поясу для відвідувачів"
+
+#: global-time-ghost.php:583
+msgid "Shared PluginJoy AI credits & Priority support"
+msgstr "Спільні ШІ-кредити PluginJoy та пріоритетна підтримка"
+
+#: global-time-ghost.php:587
+msgid "30-day money-back guarantee. No third-party API keys needed."
+msgstr "30-денна гарантія повернення коштів. Сторонні API-ключі не потрібні."
+
+#: global-time-ghost.php:591
+msgid "View Pro Features & Pricing →"
+msgstr "Переглянути функції та ціни Pro →"
+
+#: global-time-ghost.php:597
+msgid "Tips & Documentation"
+msgstr "Поради й документація"
+
+#: global-time-ghost.php:599
+msgid "Plugin Documentation"
+msgstr "Документація плагіна"
+
+#: global-time-ghost.php:600
+msgid "Support Forum"
+msgstr "Форум підтримки"
+
+#: global-time-ghost.php:613
+msgid "Copied!"
+msgstr "Скопійовано!"

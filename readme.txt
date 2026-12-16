@@ -4,7 +4,7 @@ Donate link: https://pluginjoy.com/plugins/global-time-ghost/
 Tags: timezone, local time, time converter, event time, utc
 Requires at least: 5.8
 Tested up to: 6.9
-Stable tag: 2.6.0
+Stable tag: 2.6.1
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -84,6 +84,10 @@ Only a first-party cookie (`gtg_user_tz`, `SameSite=Lax`) storing the visitor's 
 3. Gutenberg "Local Time" block with live preview and style selector.
 
 == Changelog ==
+
+= 2.6.1 =
+* **New:** Complete native translations for 23 languages (24 incl. English: NL, DE, FR, ES, IT, PT-BR, JA, PL, KO, ZH-CN, ZH-TW, TR, SV, DA, NB, FI, CS, ID, VI, RU, RO, UK, AR) with fast WordPress 6.5+ `.l10n.php` files and updated `.pot` catalog.
+* **Improved:** Full WordPress 6.9 i18n compatibility (`Domain Path: /languages` and `init` textdomain loading).
 
 = 2.6.0 =
 * **Fixed:** Restored missing `assets/timezone.js`, Gutenberg `block/` files, and translation files in `languages/`.

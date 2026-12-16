@@ -1,0 +1,195 @@
+# Copyright (C) 2026 PluginJoy by SiteBirds
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: global-time-ghost 2.6.1\n"
+"Report-Msgid-Bugs-To: https://pluginjoy.com/support/\n"
+"POT-Creation-Date: 2026-12-16 10:01+0000\n"
+"PO-Revision-Date: 2026-12-16 10:01+0000\n"
+"Last-Translator: PluginJoy by SiteBirds <hello@sitebirds.com>\n"
+"Language-Team: Norsk bokmål <hello@sitebirds.com>\n"
+"Language: nb_NO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: global-time-ghost\n"
+
+#: global-time-ghost.php:121
+msgid "Settings"
+msgstr "Innstillinger"
+
+#: global-time-ghost.php:125
+msgid "Get Pro"
+msgstr "Skaff Pro"
+
+#: global-time-ghost.php:224
+msgid "Invalid timezone."
+msgstr "Ugyldig tidssone."
+
+#: global-time-ghost.php:386 global-time-ghost.php:387
+#: global-time-ghost.php:495
+msgid "Global Time Ghost"
+msgstr "Global Time Ghost"
+
+#: global-time-ghost.php:415
+msgid "Loving Global Time Ghost?"
+msgstr "Fornøyd med Global Time Ghost?"
+
+#: global-time-ghost.php:419
+#, php-format
+msgid "You've been using it for %d days — a quick review on WordPress.org helps other WordPress site owners discover the plugin."
+msgstr "Du har brukt den i %d dager — en rask anmeldelse på WordPress.org hjelper andre WordPress-nettstedseiere med å oppdage utvidelsen."
+
+#: global-time-ghost.php:425 global-time-ghost.php:601
+msgid "Leave a review"
+msgstr "Legg igjen en anmeldelse"
+
+#: global-time-ghost.php:426
+msgid "I already reviewed"
+msgstr "Jeg har allerede anmeldt"
+
+#: global-time-ghost.php:427
+msgid "Dismiss"
+msgstr "Lukk"
+
+#: global-time-ghost.php:459 global-time-ghost.php:472
+msgid "Unauthorized"
+msgstr "Uautorisert"
+
+#: global-time-ghost.php:484
+msgid "Unauthorized access."
+msgstr "Uautorisert tilgang."
+
+#: global-time-ghost.php:496
+msgid "Show times in every visitor's local timezone"
+msgstr "Vis klokkeslett i hver besøkendes lokale tidssone"
+
+#: global-time-ghost.php:498
+msgid "PRO"
+msgstr "PRO"
+
+#: global-time-ghost.php:498
+msgid "Free"
+msgstr "Gratis"
+
+#: global-time-ghost.php:507
+msgid "Active Conversions"
+msgstr "Aktive konverteringer"
+
+#: global-time-ghost.php:515
+msgid "Unique Timezones"
+msgstr "Unike tidssoner"
+
+#: global-time-ghost.php:523
+msgid "Days Active"
+msgstr "Dager aktiv"
+
+#: global-time-ghost.php:530
+msgid "Quick Start"
+msgstr "Hurtigstart"
+
+#: global-time-ghost.php:531
+msgid "Use the shortcode anywhere on your site:"
+msgstr "Bruk kortkoden hvor som helst på nettstedet ditt:"
+
+#: global-time-ghost.php:535
+msgid "Copy"
+msgstr "Kopier"
+
+#: global-time-ghost.php:538
+msgid "Examples:"
+msgstr "Eksempler:"
+
+#: global-time-ghost.php:540
+msgid "Default format with badge"
+msgstr "Standardformat med merke"
+
+#: global-time-ghost.php:541
+msgid "Custom time-only format"
+msgstr "Egendefinert format med kun klokkeslett"
+
+#: global-time-ghost.php:542
+msgid "Plain inline text (no badge)"
+msgstr "Ren løpende tekst (uten merke)"
+
+#: global-time-ghost.php:545
+msgid "Gutenberg Block:"
+msgstr "Gutenberg-blokk:"
+
+#: global-time-ghost.php:550
+#, php-format
+msgid "Search for %s in the WordPress block inserter to add a live-preview local time block."
+msgstr "Søk etter %s i WordPress-blokkvelgeren for å sette inn en blokk for lokal tid med direkte forhåndsvisning."
+
+#: global-time-ghost.php:570
+msgid "Upgrade to Global Time Ghost Pro"
+msgstr "Oppgrader til Global Time Ghost Pro"
+
+#: global-time-ghost.php:571
+msgid "Premium AI included"
+msgstr "Premium AI inkludert"
+
+#: global-time-ghost.php:574
+msgid "Stop fighting timezones — start converting them."
+msgstr "Slutt å kjempe mot tidssoner — begynn å konvertere dem."
+
+#: global-time-ghost.php:575
+msgid "Pro adds AI Optimal Posting Times, Smart Scheduling, deep WooCommerce / Events Calendar / LearnDash integration, custom badge styling, and timezone conversion analytics."
+msgstr "Pro legger til AI-optimale publiseringstidspunkter, smart planlegging, dyp integrasjon med WooCommerce / The Events Calendar / LearnDash, egendefinert merkestil og analyse av tidssonekonverteringer."
+
+#: global-time-ghost.php:579
+msgid "AI Optimal Posting Times"
+msgstr "AI-optimale publiseringstidspunkter"
+
+#: global-time-ghost.php:579
+msgid "per-timezone publish recommendations"
+msgstr "publiseringsanbefalinger per tidssone"
+
+#: global-time-ghost.php:580
+msgid "AI Smart Scheduling"
+msgstr "AI smart planlegging"
+
+#: global-time-ghost.php:580
+msgid "schedule launches for each global region"
+msgstr "planlegg lanseringer for hver globale region"
+
+#: global-time-ghost.php:581
+msgid "WooCommerce + Events Calendar + LearnDash"
+msgstr "WooCommerce + Events Calendar + LearnDash"
+
+#: global-time-ghost.php:581
+msgid "auto-convert sale, event, deadline, and course times"
+msgstr "konverter automatisk tider for salg, arrangementer, frister og kurs"
+
+#: global-time-ghost.php:582
+msgid "Custom badge themes + visitor timezone switcher widget"
+msgstr "Egendefinerte merketemaer + tidssonevelger-widget for besøkende"
+
+#: global-time-ghost.php:583
+msgid "Shared PluginJoy AI credits & Priority support"
+msgstr "Delte PluginJoy AI-kreditter og prioritert brukerstøtte"
+
+#: global-time-ghost.php:587
+msgid "30-day money-back guarantee. No third-party API keys needed."
+msgstr "30 dagers pengene tilbake-garanti. Ingen tredjeparts API-nøkler kreves."
+
+#: global-time-ghost.php:591
+msgid "View Pro Features & Pricing →"
+msgstr "Se Pro-funksjoner og priser →"
+
+#: global-time-ghost.php:597
+msgid "Tips & Documentation"
+msgstr "Tips og dokumentasjon"
+
+#: global-time-ghost.php:599
+msgid "Plugin Documentation"
+msgstr "Dokumentasjon for utvidelsen"
+
+#: global-time-ghost.php:600
+msgid "Support Forum"
+msgstr "Brukerstøtteforum"
+
+#: global-time-ghost.php:613
+msgid "Copied!"
+msgstr "Kopiert!"
