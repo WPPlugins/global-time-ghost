@@ -3,7 +3,7 @@
  * Plugin Name:       Global Time Ghost – Local Time Converter
  * Plugin URI:        https://wordpress.org/plugins/global-time-ghost/
  * Description:       Show any UTC date and time in every visitor's local timezone automatically. Zero-jQuery ~2 KB script, Gutenberg block + shortcode, cache & CDN friendly.
- * Version:           2.6.1
+ * Version:           2.6.2
  * Author:            PluginJoy
  * Author URI:        https://pluginjoy.com
  * License:           GPL-2.0-or-later
@@ -11,7 +11,7 @@
  * Text Domain:       global-time-ghost
  * Domain Path:       /languages
  * Requires at least: 5.8
- * Tested up to:      6.9
+ * Tested up to: 7.2
  * Requires PHP:      7.4
  *
  * @package Global_Time_Ghost
@@ -21,7 +21,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'GTG_VERSION', '2.6.1' );
+define( 'GTG_VERSION', '2.6.2' );
 define( 'GTG_FILE', __FILE__ );
 define( 'GTG_DIR', plugin_dir_path( __FILE__ ) );
 define( 'GTG_URL', plugin_dir_url( __FILE__ ) );

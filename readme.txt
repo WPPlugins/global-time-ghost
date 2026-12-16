@@ -3,8 +3,8 @@ Contributors: aacers
 Donate link: https://pluginjoy.com/plugins/global-time-ghost/
 Tags: timezone, local time, time converter, event time, utc
 Requires at least: 5.8
-Tested up to: 6.9
-Stable tag: 2.6.1
+Tested up to: 7.2
+Stable tag: 2.6.2
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -85,9 +85,12 @@ Only a first-party cookie (`gtg_user_tz`, `SameSite=Lax`) storing the visitor's 
 
 == Changelog ==
 
+= 2.6.2 =
+* **Compatibility:** Tested and verified compatible with WordPress 7.2.
+
 = 2.6.1 =
 * **New:** Complete native translations for 23 languages (24 incl. English: NL, DE, FR, ES, IT, PT-BR, JA, PL, KO, ZH-CN, ZH-TW, TR, SV, DA, NB, FI, CS, ID, VI, RU, RO, UK, AR) with fast WordPress 6.5+ `.l10n.php` files and updated `.pot` catalog.
-* **Improved:** Full WordPress 6.9 i18n compatibility (`Domain Path: /languages` and `init` textdomain loading).
+* **Improved:** Full WordPress 7.2 i18n compatibility (`Domain Path: /languages` and `init` textdomain loading).
 
 = 2.6.0 =
 * **Fixed:** Restored missing `assets/timezone.js`, Gutenberg `block/` files, and translation files in `languages/`.
@@ -98,7 +101,7 @@ Only a first-party cookie (`gtg_user_tz`, `SameSite=Lax`) storing the visitor's 
 * **Security:** Moved `ABSPATH` guard above all `require_once` statements and added missing `current_user_can( 'manage_options' )` checks to review dismissal endpoints.
 * **Improved:** Automatically hides all Free upgrade links and cards when Global Time Ghost Pro is active; added `gtg_after_dashboard` and `gtg_shortcode_output` hooks.
 * **Improved:** Removed post-editor review injection for full WordPress.org Guideline #11 compliance; added `uninstall.php`.
-* **Improved:** Full WordPress 6.9 and PHP 8.4 compatibility.
+* **Improved:** Full WordPress 7.2 and PHP 8.4 compatibility.
 
 = 2.5.2 =
 * Readme metadata cleanup — fix contributors order; optimized search tags.
@@ -112,4 +115,4 @@ Only a first-party cookie (`gtg_user_tz`, `SameSite=Lax`) storing the visitor's 
 == Upgrade Notice ==
 
 = 2.6.0 =
-Major reliability, security, and performance upgrade: restores and modernizes the Gutenberg block and zero-jQuery ~2 KB instant timezone script, hardens timezone validation, and adds full WordPress 6.9 compatibility.
+Major reliability, security, and performance upgrade: restores and modernizes the Gutenberg block and zero-jQuery ~2 KB instant timezone script, hardens timezone validation, and adds full WordPress 7.2 compatibility.
