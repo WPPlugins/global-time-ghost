@@ -1,9 +1,9 @@
 <?php
 /**
- * Plugin Name:       Global Time Ghost – Local Time Converter
+ * Plugin Name:       Global Time Ghost – Local Timezone Converter for Events & UTC
  * Plugin URI:        https://wordpress.org/plugins/global-time-ghost/
- * Description:       Show any UTC date and time in every visitor's local timezone automatically. Zero-jQuery ~2 KB script, Gutenberg block + shortcode, cache & CDN friendly.
- * Version:           2.6.2
+ * Description:       Automatic UTC to local time zone converter for webinars, events, and sales. Handles daylight saving time via Gutenberg block or shortcode (~2 KB).
+ * Version:           2.6.3
  * Author:            PluginJoy
  * Author URI:        https://pluginjoy.com
  * License:           GPL-2.0-or-later
@@ -21,7 +21,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'GTG_VERSION', '2.6.2' );
+define( 'GTG_VERSION', '2.6.3' );
 define( 'GTG_FILE', __FILE__ );
 define( 'GTG_DIR', plugin_dir_path( __FILE__ ) );
 define( 'GTG_URL', plugin_dir_url( __FILE__ ) );
@@ -98,6 +98,8 @@ final class Global_Time_Ghost {
 		add_action( 'admin_menu', array( $this, 'admin_menu' ) );
 		add_action( 'admin_notices', array( $this, 'review_banner' ) );
 		add_filter( 'plugin_action_links_' . plugin_basename( GTG_FILE ), array( $this, 'action_links' ) );
+		add_filter( 'plugin_row_meta', array( $this, 'plugin_row_meta' ), 10, 2 );
+		add_filter( 'admin_footer_text', array( $this, 'admin_footer_text' ) );
 	}
 
 	/**
@@ -126,6 +128,47 @@ final class Global_Time_Ghost {
 		}
 
 		return array_merge( $extra, $links );
+	}
+
+	/**
+	 * Plugin list row meta links (Support + Rate this plugin).
+	 *
+	 * @param array  $links Existing meta links.
+	 * @param string $file  Plugin file basename.
+	 * @return array
+	 */
+	public function plugin_row_meta( $links, $file ) {
+		if ( plugin_basename( GTG_FILE ) !== $file ) {
+			return $links;
+		}
+
+		$links[] = '<a href="' . esc_url( 'https://wordpress.org/support/plugin/global-time-ghost/' ) . '" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Support', 'global-time-ghost' ) . '</a>';
+		$links[] = '<a href="' . esc_url( 'https://wordpress.org/support/plugin/global-time-ghost/reviews/#new-post' ) . '" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Rate this plugin', 'global-time-ghost' ) . '</a>';
+
+		return $links;
+	}
+
+	/**
+	 * Subtle admin footer text strictly on Global Time Ghost's own screen.
+	 *
+	 * @param string $text Existing footer text.
+	 * @return string
+	 */
+	public function admin_footer_text( $text ) {
+		$screen = function_exists( 'get_current_screen' ) ? get_current_screen() : null;
+		if ( ! $screen || 'toplevel_page_global-time-ghost' !== $screen->id ) {
+			return $text;
+		}
+
+		$review_link  = '<a href="' . esc_url( 'https://wordpress.org/support/plugin/global-time-ghost/reviews/#new-post' ) . '" target="_blank" rel="noopener noreferrer">' . esc_html__( 'WordPress.org', 'global-time-ghost' ) . '</a>';
+		$support_link = '<a href="' . esc_url( 'https://wordpress.org/support/plugin/global-time-ghost/' ) . '" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Support Forum', 'global-time-ghost' ) . '</a>';
+
+		return sprintf(
+			/* translators: 1: WordPress.org reviews link, 2: WordPress.org support forum link */
+			esc_html__( 'Enjoying Global Time Ghost? Leave an honest review on %1$s · Need help? Visit our %2$s.', 'global-time-ghost' ),
+			$review_link,
+			$support_link
+		);
 	}
 
 	/**
@@ -408,7 +451,8 @@ final class Global_Time_Ghost {
 
 		$install     = (int) get_option( 'gtg_activation_time', (int) get_option( 'gtg_install_time', time() ) );
 		$days_active = max( 7, (int) floor( ( time() - $install ) / DAY_IN_SECONDS ) );
-		$review_url  = 'https://wordpress.org/support/plugin/global-time-ghost/reviews/?rate=5#new-post';
+		$review_url  = 'https://wordpress.org/support/plugin/global-time-ghost/reviews/#new-post';
+		$support_url = 'https://wordpress.org/support/plugin/global-time-ghost/';
 		?>
 		<div class="notice notice-info gtg-review-notice" style="border-left-color:#9333ea;padding:14px 18px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
 			<div style="flex:1;min-width:280px;">
@@ -423,6 +467,7 @@ final class Global_Time_Ghost {
 			</div>
 			<div style="display:flex;gap:8px;flex-wrap:wrap;">
 				<a href="<?php echo esc_url( $review_url ); ?>" target="_blank" rel="noopener noreferrer" class="button button-primary" style="background:#9333ea;border-color:#7e22ce;"><?php esc_html_e( 'Leave a review', 'global-time-ghost' ); ?></a>
+				<a href="<?php echo esc_url( $support_url ); ?>" target="_blank" rel="noopener noreferrer" class="button"><?php esc_html_e( 'Support Forum', 'global-time-ghost' ); ?></a>
 				<button type="button" class="button gtg-already-reviewed"><?php esc_html_e( 'I already reviewed', 'global-time-ghost' ); ?></button>
 				<button type="button" class="button gtg-dismiss-review"><?php esc_html_e( 'Dismiss', 'global-time-ghost' ); ?></button>
 			</div>
@@ -598,7 +643,7 @@ final class Global_Time_Ghost {
 					<ul class="gtg-doc-links">
 						<li><a href="https://wordpress.org/plugins/global-time-ghost/" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Plugin Documentation', 'global-time-ghost' ); ?></a></li>
 						<li><a href="https://wordpress.org/support/plugin/global-time-ghost/" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Support Forum', 'global-time-ghost' ); ?></a></li>
-						<li><a href="https://wordpress.org/support/plugin/global-time-ghost/reviews/?rate=5#new-post" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Leave a review', 'global-time-ghost' ); ?></a></li>
+						<li><a href="https://wordpress.org/support/plugin/global-time-ghost/reviews/#new-post" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Leave a review', 'global-time-ghost' ); ?></a></li>
 					</ul>
 				</div>
 			</div>
